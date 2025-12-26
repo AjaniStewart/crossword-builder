@@ -1,7 +1,7 @@
 
 # Crossword Builder
 
-Simple crossword builder with a desktop GUI.
+Simple crossword builder with a desktop GUI. Vibe coded
 
 ## Run (uv)
 
